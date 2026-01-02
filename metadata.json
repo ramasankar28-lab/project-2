@@ -1,0 +1,8 @@
+{
+  "name": "WebSaga Academic ERP",
+  "description": "A sophisticated academic management platform with advanced navigation, reporting, and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
